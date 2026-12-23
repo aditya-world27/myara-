@@ -21,3 +21,4 @@ service until the Cloudflare version passes health, webhook, and storage tests.
 
 Keep VERIFY_TOKEN, APP_SECRET, and ADMIN_API_KEY out of GitHub. Add them only
 as Cloudflare Worker secrets after the database compatibility work is done.
+
