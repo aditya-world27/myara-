@@ -1,7 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "mayra-whatsapp-ai",
-  "main": "src/worker.py",
+  "main": "worker.py",
   "compatibility_date": "2026-12-23",
   "compatibility_flags": ["python_workers"],
   "workers_dev": true
