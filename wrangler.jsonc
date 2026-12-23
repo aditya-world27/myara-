@@ -1,7 +1,10 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "mayra-whatsapp-ai",
-  "main": "worker.py",
+  "name": "myara",
+  "main": "src/worker.py",
+  "build": {
+    "command": "mkdir -p src && cp worker.py app.py database.py src/"
+  },
   "compatibility_date": "2026-12-23",
   "compatibility_flags": ["python_workers"],
   "workers_dev": true
