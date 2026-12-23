@@ -1,7 +1,8 @@
+
 [project]
 name = "mayra-whatsapp"
 version = "0.1.0"
-description = "MAYRA WhatsApp webhook service for Cloudflare Workers"
+description = "MAYRA WhatsApp webhook service"
 requires-python = ">=3.12"
 dependencies = [
     "flask==3.1.2",
@@ -12,3 +13,6 @@ dev = [
     "workers-py",
     "workers-runtime-sdk",
 ]
+
+[tool.setuptools]
+py-modules = []
